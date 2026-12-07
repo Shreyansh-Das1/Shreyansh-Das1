@@ -43,7 +43,7 @@ Building high-throughput backend services, distributed systems, scalable deep le
 
 ### 🌱 Currently Deepening
 
-Distributed Systems Design · High-Performance Backends · Scalable ML Systems
+Generative AI · High-Performance Backends · Scalable ML Systems
 
 ---
 
